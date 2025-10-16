@@ -23,7 +23,7 @@ under the License.
 	<parent>
         <groupId>com.xenoamess.necrodialysis.flink-connector-pulsar</groupId>
 		<artifactId>flink-connector-pulsar-parent</artifactId>
-		<version>4.2.2-SNAPSHOT</version>
+		<version>4.2.2-flink-1.18.1-x2</version>
 	</parent>
 	<modelVersion>4.0.0</modelVersion>
 
