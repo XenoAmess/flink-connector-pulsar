@@ -219,6 +219,10 @@ public class PulsarSourceEnumerator
             CursorPosition position =
                     startCursor.position(partition.getTopic(), partition.getPartitionId());
 
+            if (position == null) {
+                position = new CursorPosition(Long.MAX_VALUE);
+            }
+
             try {
                 // If resetSubscriptionCursor is set to true, the position is reset to the position
                 // specified by StartCursor each time
