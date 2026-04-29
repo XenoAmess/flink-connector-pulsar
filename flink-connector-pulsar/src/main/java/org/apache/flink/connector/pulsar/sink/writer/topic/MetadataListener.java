@@ -113,8 +113,7 @@ public class MetadataListener implements Serializable, Closeable {
                                             throws ExecutionException, InterruptedException {
                                         PartitionedTopicMetadata metadata =
                                                 clientImpl
-                                                        .getPartitionedTopicMetadata(
-                                                                topic, true, true)
+                                                        .getPartitionedTopicMetadata(topic)
                                                         .get();
                                         return Optional.of(metadata.partitions);
                                     }
